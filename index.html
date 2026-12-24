@@ -165,9 +165,33 @@
   }
   .float-wa svg{width:28px;height:28px}
 
+  /* price */
+  .price{
+    background:linear-gradient(160deg,var(--panel-2),var(--panel));
+    border:1px solid var(--line);border-radius:24px;padding:34px 28px;
+  }
+  .price .tag{
+    display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(37,211,102,.35);
+    background:rgba(37,211,102,.12);color:#bff3d3;font-size:.8rem;font-weight:800;
+    padding:6px 12px;border-radius:999px;margin-bottom:14px;
+  }
+  .price h2{font-size:clamp(1.7rem,3.2vw,2.5rem)}
+  .price .sub{color:var(--muted);margin-top:10px;max-width:56ch}
+  .facts{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:24px}
+  .fact{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+  .fact span{display:block;color:var(--muted);font-size:.8rem;font-weight:700;margin-bottom:4px}
+  .fact b{font-size:1rem;font-weight:800}
+  .note{
+    margin-top:20px;border:1px solid #5a4420;background:rgba(214,158,46,.12);
+    border-radius:14px;padding:16px 18px;color:#f0dcb4;font-size:.9rem;
+  }
+  .note b{color:#ffd479;display:block;margin-bottom:4px}
+  .price .cta-row{margin-top:22px}
+
   @media(max-width:900px){
     .hero-grid{grid-template-columns:1fr;gap:36px}
     .cards,.steps{grid-template-columns:1fr}
+    .facts{grid-template-columns:1fr}
     .phone{max-width:420px}
     section{padding:48px 0}
   }
@@ -185,6 +209,7 @@
       <a href="#features">المميزات</a>
       <a href="#how">إزاي بيشتغل</a>
       <a href="#who">لمين</a>
+      <a href="#price">السعر</a>
       <a href="#contact">تواصل</a>
     </nav>
     <a class="nav-cta" href="https://wa.me/201070203372?text=WaBot%20Pro" target="_blank" rel="noopener">كلّمنا على واتساب</a>
@@ -307,6 +332,29 @@
         <span class="chip">مطاعم وكافيهات</span>
         <span class="chip">مراكز خدمات</span>
         <span class="chip">أي شغل بيبيع على واتساب</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="price">
+    <div class="wrap">
+      <div class="price">
+        <span class="tag">عرض لمدة شهرين</span>
+        <h2>500 جنيه في الشهر</h2>
+        <p class="sub">الاشتراك على موديلاتنا جوه البوت، واستخدام البوت نفسه مجاني. العرض شغال لحد 24 فبراير 2027.</p>
+        <div class="facts">
+          <div class="fact"><span>اللي جواه</span><b>1,000,000 توكن لموديلاتنا</b></div>
+          <div class="fact"><span>استخدام البوت</span><b>مجاني</b></div>
+          <div class="fact"><span>الاشتراك</span><b>للموديلات مش للبوت</b></div>
+          <div class="fact"><span>العرض لحد</span><b>24 فبراير 2027</b></div>
+        </div>
+        <div class="note">
+          <b>ده عرض لمدة شهرين، مش السعر الدائم</b>
+          العرض شغال لحد 24 فبراير 2027 وبعدها بيتشال. السعر اللي بعده لسه مش محدد، ومش هتتحاسب على حاجة من غير ما توافق عليها قبلها.
+        </div>
+        <div class="cta-row">
+          <a class="btn btn-wa" href="https://wa.me/201070203372?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AA%D8%B1%20%D8%B9%D9%86%20WaBot%20Pro" target="_blank" rel="noopener">كلّمني على واتساب</a>
+        </div>
       </div>
     </div>
   </section>
